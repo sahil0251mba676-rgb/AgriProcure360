@@ -19,9 +19,8 @@ import { askAgriBot } from './src/server/agribot.ts';
 
 dotenv.config();
 
-async function startServer() {
+export function createApp() {
   const app = express();
-  const PORT = 3000;
 
   app.use(express.json({ limit: '2mb' }));
 
@@ -454,7 +453,12 @@ async function startServer() {
     }
   });
 
-  // ---------- VITE / STATIC SERVING ----------
+  return app;
+}
+
+async function startServer() {
+  const app = createApp();
+  const PORT = Number(process.env.PORT || 3000);
 
   if (process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({
@@ -475,7 +479,9 @@ async function startServer() {
   });
 }
 
-startServer().catch((err) => {
-  console.error('Failed to start AgriProcure 360 server:', err);
-  process.exit(1);
-});
+if (!process.env.VERCEL) {
+  startServer().catch((err) => {
+    console.error('Failed to start AgriProcure 360 server:', err);
+    process.exit(1);
+  });
+}
