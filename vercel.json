@@ -1,5 +1,7 @@
-Get-Content: 
-Line |
-  16 |  Get-Content -Raw -LiteralPath vercel.json
-     |  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     | Cannot find path 'vercel.json' because it does not exist.
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
