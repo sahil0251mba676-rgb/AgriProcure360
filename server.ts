@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import path from 'node:path';
 import express from 'express';
 import dotenv from 'dotenv';
-import { createServer as createViteServer } from 'vite';
+
 import type { UserRole } from './src/shared/types.ts';
 import { getDb, saveDb, resetToSampleData } from './src/server/db.ts';
 import {
@@ -461,6 +461,7 @@ async function startServer() {
   const PORT = Number(process.env.PORT || 3000);
 
   if (process.env.NODE_ENV !== 'production') {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
