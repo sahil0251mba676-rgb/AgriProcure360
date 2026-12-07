@@ -1,0 +1,8 @@
+{
+  "name": "AgriProcure 360",
+  "description": "SAP S/4HANA-inspired full-stack agricultural ERP managing farmer procurement, quality inspection, warehouse inventory, logistics, production, sales, GST accounting, and Gemini AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,1704 @@
+{
+  "adminClaimed": false,
+  "users": [],
+  "counters": {
+    "FRM": 5,
+    "VND": 3,
+    "CUS": 3,
+    "CRP": 6,
+    "MAT": 7,
+    "WH": 3,
+    "PR": 2,
+    "RFQ": 1,
+    "PO": 1,
+    "CPO": 5,
+    "QI": 4,
+    "GR": 5,
+    "GI": 3,
+    "ST": 0,
+    "BATCH": 5,
+    "TRN": 2,
+    "SHP": 2,
+    "BOM": 2,
+    "PROD": 2,
+    "SQ": 2,
+    "SO": 1,
+    "VINV": 1,
+    "SINV": 1,
+    "FPAY": 1,
+    "VPAY": 0,
+    "CPAY": 1,
+    "JE": 9,
+    "REV": 0
+  },
+  "farmers": [
+    {
+      "id": "frm-1",
+      "code": "FRM-0001",
+      "name": "Harpreet Singh Gill",
+      "phone": "+91 98140 22190",
+      "village": "Taraori",
+      "district": "Karnal",
+      "state": "Haryana",
+      "landAcres": 28.5,
+      "primaryCrops": [
+        "Pusa 1121 Basmati Paddy",
+        "Sharbati Wheat"
+      ],
+      "kisanId": "HR-KRN-448210",
+      "bankName": "State Bank of India",
+      "accountNumber": "30984412098",
+      "ifscCode": "SBIN0001422",
+      "upiId": "harpreet.gill@oksbi",
+      "status": "Active",
+      "createdAt": "2026-08-10T09:00:00Z"
+    },
+    {
+      "id": "frm-2",
+      "code": "FRM-0002",
+      "name": "Rajeshwar Patidar",
+      "phone": "+91 94250 77812",
+      "village": "Ashta",
+      "district": "Sehore",
+      "state": "Madhya Pradesh",
+      "landAcres": 34,
+      "primaryCrops": [
+        "MP Sharbati Wheat",
+        "Soybean JS-335",
+        "Kabuli Chana"
+      ],
+      "kisanId": "MP-SEH-892014",
+      "bankName": "Bank of Baroda",
+      "accountNumber": "22019481023",
+      "ifscCode": "BARB0ASHTAX",
+      "upiId": "rajeshwar.patidar@barodampay",
+      "status": "Active",
+      "createdAt": "2026-08-14T10:15:00Z"
+    },
+    {
+      "id": "frm-3",
+      "code": "FRM-0003",
+      "name": "Balwinder Kaur Sandhu",
+      "phone": "+91 98765 34901",
+      "village": "Ajnala",
+      "district": "Amritsar",
+      "state": "Punjab",
+      "landAcres": 21,
+      "primaryCrops": [
+        "Pusa 1121 Basmati Paddy",
+        "Yellow Mustard"
+      ],
+      "kisanId": "PB-AMR-551029",
+      "bankName": "Punjab National Bank",
+      "accountNumber": "0412000188741",
+      "ifscCode": "PUNB0041200",
+      "upiId": "balwinder.sandhu@ybl",
+      "status": "Active",
+      "createdAt": "2026-09-02T08:30:00Z"
+    },
+    {
+      "id": "frm-4",
+      "code": "FRM-0004",
+      "name": "Vilasrao Deshmukh",
+      "phone": "+91 97654 11902",
+      "village": "Ausa",
+      "district": "Latur",
+      "state": "Maharashtra",
+      "landAcres": 19.5,
+      "primaryCrops": [
+        "Soybean JS-335",
+        "Nizamabad Turmeric Finger"
+      ],
+      "kisanId": "MH-LAT-339184",
+      "bankName": "HDFC Bank",
+      "accountNumber": "5010029481722",
+      "ifscCode": "HDFC0001824",
+      "upiId": "vilas.deshmukh@okhdfcbank",
+      "status": "Active",
+      "createdAt": "2026-09-12T11:20:00Z"
+    },
+    {
+      "id": "frm-5",
+      "code": "FRM-0005",
+      "name": "Mahendra Pratap Verma",
+      "phone": "+91 99180 65432",
+      "village": "Dewa",
+      "district": "Barabanki",
+      "state": "Uttar Pradesh",
+      "landAcres": 15,
+      "primaryCrops": [
+        "Yellow Mustard",
+        "MP Sharbati Wheat"
+      ],
+      "kisanId": "UP-BBK-771204",
+      "bankName": "Union Bank of India",
+      "accountNumber": "4829020100441",
+      "ifscCode": "UBIN0548290",
+      "upiId": "mahendra.verma@okaxis",
+      "status": "Active",
+      "createdAt": "2026-09-20T14:00:00Z"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "vnd-1",
+      "code": "VND-0001",
+      "name": "Kaveri Agri Packaging Pvt Ltd",
+      "category": "Packaging",
+      "gstin": "06AAACK4821M1Z5",
+      "state": "Haryana",
+      "contactPerson": "Suresh Menon",
+      "phone": "+91 98112 44091",
+      "email": "sales@kaveripack.in",
+      "paymentTermsDays": 30,
+      "bankDetails": "ICICI Bank · A/C 004105009182 · IFSC ICIC0000041",
+      "status": "Active",
+      "createdAt": "2026-08-01T09:00:00Z"
+    },
+    {
+      "id": "vnd-2",
+      "code": "VND-0002",
+      "name": "Shree Ganesh Jute & Sacks Co.",
+      "category": "Packaging",
+      "gstin": "23AABCS9921L1Z2",
+      "state": "Madhya Pradesh",
+      "contactPerson": "Anil Kabra",
+      "phone": "+91 98260 33190",
+      "email": "dispatch@ganeshjute.in",
+      "paymentTermsDays": 30,
+      "bankDetails": "Axis Bank · A/C 919020038192 · IFSC UTIB0000412",
+      "status": "Active",
+      "createdAt": "2026-08-03T10:00:00Z"
+    },
+    {
+      "id": "vnd-3",
+      "code": "VND-0003",
+      "name": "Narmada Agro Commodity Traders",
+      "category": "Commodity Trader",
+      "gstin": "23AADCN5519H1Z8",
+      "state": "Madhya Pradesh",
+      "contactPerson": "Prakash Tiwari",
+      "phone": "+91 94253 88120",
+      "email": "trade@narmadaagro.in",
+      "paymentTermsDays": 15,
+      "bankDetails": "SBI · A/C 31829044123 · IFSC SBIN0004812",
+      "status": "Active",
+      "createdAt": "2026-08-05T11:00:00Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cus-1",
+      "code": "CUS-0001",
+      "name": "Kohinoor Heritage Foods Ltd",
+      "segment": "Exporter",
+      "gstin": "06AAACK1190R1Z9",
+      "state": "Haryana",
+      "contactPerson": "Vikramjit Oberoi",
+      "phone": "+91 98101 55200",
+      "email": "procurement@kohinoorheritage.in",
+      "creditLimitInr": 4500000,
+      "paymentTermsDays": 30,
+      "status": "Active",
+      "createdAt": "2026-08-08T09:30:00Z"
+    },
+    {
+      "id": "cus-2",
+      "code": "CUS-0002",
+      "name": "Annapurna Roller Flour Mills",
+      "segment": "Flour & Rice Mill",
+      "gstin": "23AABCA8842E1Z4",
+      "state": "Madhya Pradesh",
+      "contactPerson": "Raghavendra Joshi",
+      "phone": "+91 94251 22890",
+      "email": "orders@annapurnamills.in",
+      "creditLimitInr": 3000000,
+      "paymentTermsDays": 21,
+      "status": "Active",
+      "createdAt": "2026-08-12T10:45:00Z"
+    },
+    {
+      "id": "cus-3",
+      "code": "CUS-0003",
+      "name": "Sahyadri Retail Mart Pvt Ltd",
+      "segment": "Retail Chain",
+      "gstin": "27AADCS7710Q1Z1",
+      "state": "Maharashtra",
+      "contactPerson": "Meera Kulkarni",
+      "phone": "+91 98220 99311",
+      "email": "supply@sahyadrimart.in",
+      "creditLimitInr": 2500000,
+      "paymentTermsDays": 15,
+      "status": "Active",
+      "createdAt": "2026-08-18T12:00:00Z"
+    }
+  ],
+  "crops": [
+    {
+      "id": "crp-1",
+      "code": "CRP-001",
+      "name": "Pusa 1121 Basmati Paddy",
+      "variety": "Long Grain Aromatic",
+      "season": "Kharif",
+      "hsnCode": "1006",
+      "gstRatePercent": 0,
+      "baseUom": "QUINTAL",
+      "mspPerQuintalInr": 2320,
+      "gradeARatePerQuintalInr": 4250,
+      "gradeBRatePerQuintalInr": 3950,
+      "gradeCRatePerQuintalInr": 3500,
+      "shelfLifeDays": 365
+    },
+    {
+      "id": "crp-2",
+      "code": "CRP-002",
+      "name": "MP Sharbati Wheat",
+      "variety": "Sehore Premium Gold",
+      "season": "Rabi",
+      "hsnCode": "1001",
+      "gstRatePercent": 0,
+      "baseUom": "QUINTAL",
+      "mspPerQuintalInr": 2425,
+      "gradeARatePerQuintalInr": 3450,
+      "gradeBRatePerQuintalInr": 3150,
+      "gradeCRatePerQuintalInr": 2800,
+      "shelfLifeDays": 365
+    },
+    {
+      "id": "crp-3",
+      "code": "CRP-003",
+      "name": "Yellow Mustard Seed",
+      "variety": "RH-749 High Oil",
+      "season": "Rabi",
+      "hsnCode": "1207",
+      "gstRatePercent": 0,
+      "baseUom": "QUINTAL",
+      "mspPerQuintalInr": 5950,
+      "gradeARatePerQuintalInr": 6200,
+      "gradeBRatePerQuintalInr": 5850,
+      "gradeCRatePerQuintalInr": 5400,
+      "shelfLifeDays": 270
+    },
+    {
+      "id": "crp-4",
+      "code": "CRP-004",
+      "name": "Soybean JS-335",
+      "variety": "Non-GMO High Protein",
+      "season": "Kharif",
+      "hsnCode": "1201",
+      "gstRatePercent": 0,
+      "baseUom": "QUINTAL",
+      "mspPerQuintalInr": 4892,
+      "gradeARatePerQuintalInr": 5100,
+      "gradeBRatePerQuintalInr": 4800,
+      "gradeCRatePerQuintalInr": 4450,
+      "shelfLifeDays": 240
+    },
+    {
+      "id": "crp-5",
+      "code": "CRP-005",
+      "name": "Kabuli Chana",
+      "variety": "Dollar Bold 12mm",
+      "season": "Rabi",
+      "hsnCode": "0713",
+      "gstRatePercent": 0,
+      "baseUom": "QUINTAL",
+      "mspPerQuintalInr": 5650,
+      "gradeARatePerQuintalInr": 9400,
+      "gradeBRatePerQuintalInr": 8600,
+      "gradeCRatePerQuintalInr": 7800,
+      "shelfLifeDays": 300
+    },
+    {
+      "id": "crp-6",
+      "code": "CRP-006",
+      "name": "Nizamabad Turmeric Finger",
+      "variety": "Curcumin 4.5%+",
+      "season": "Kharif",
+      "hsnCode": "0910",
+      "gstRatePercent": 5,
+      "baseUom": "QUINTAL",
+      "mspPerQuintalInr": 9200,
+      "gradeARatePerQuintalInr": 14800,
+      "gradeBRatePerQuintalInr": 13200,
+      "gradeCRatePerQuintalInr": 11500,
+      "shelfLifeDays": 540
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-1",
+      "code": "MAT-RAW-1121",
+      "name": "Raw Pusa 1121 Basmati Paddy",
+      "type": "RAW_CROP",
+      "cropId": "crp-1",
+      "hsnCode": "1006",
+      "gstRatePercent": 0,
+      "baseUom": "QUINTAL",
+      "standardPricePerKgInr": 42.5,
+      "minStockKg": 15000,
+      "shelfLifeDays": 365
+    },
+    {
+      "id": "mat-2",
+      "code": "MAT-RAW-SHBW",
+      "name": "Raw MP Sharbati Wheat",
+      "type": "RAW_CROP",
+      "cropId": "crp-2",
+      "hsnCode": "1001",
+      "gstRatePercent": 0,
+      "baseUom": "QUINTAL",
+      "standardPricePerKgInr": 34.5,
+      "minStockKg": 12000,
+      "shelfLifeDays": 365
+    },
+    {
+      "id": "mat-3",
+      "code": "MAT-RAW-YMST",
+      "name": "Raw Yellow Mustard Seed",
+      "type": "RAW_CROP",
+      "cropId": "crp-3",
+      "hsnCode": "1207",
+      "gstRatePercent": 0,
+      "baseUom": "QUINTAL",
+      "standardPricePerKgInr": 62,
+      "minStockKg": 8000,
+      "shelfLifeDays": 270
+    },
+    {
+      "id": "mat-4",
+      "code": "MAT-RAW-SOY",
+      "name": "Raw Soybean JS-335",
+      "type": "RAW_CROP",
+      "cropId": "crp-4",
+      "hsnCode": "1201",
+      "gstRatePercent": 0,
+      "baseUom": "QUINTAL",
+      "standardPricePerKgInr": 51,
+      "minStockKg": 10000,
+      "shelfLifeDays": 240
+    },
+    {
+      "id": "mat-5",
+      "code": "MAT-PKG-PP25",
+      "name": "25kg BOPP Laminated Agri Bag",
+      "type": "PACKAGING",
+      "hsnCode": "3923",
+      "gstRatePercent": 18,
+      "baseUom": "KG",
+      "standardPricePerKgInr": 145,
+      "minStockKg": 500,
+      "shelfLifeDays": 1095
+    },
+    {
+      "id": "mat-6",
+      "code": "MAT-FG-BAS25",
+      "name": "1121 Steam Basmati Rice (Finished)",
+      "type": "FINISHED_GOOD",
+      "cropId": "crp-1",
+      "hsnCode": "1006",
+      "gstRatePercent": 5,
+      "baseUom": "QUINTAL",
+      "standardPricePerKgInr": 86,
+      "minStockKg": 5000,
+      "shelfLifeDays": 365
+    },
+    {
+      "id": "mat-7",
+      "code": "MAT-FG-ATTA50",
+      "name": "Chakki Sharbati Whole Wheat Atta",
+      "type": "FINISHED_GOOD",
+      "cropId": "crp-2",
+      "hsnCode": "1101",
+      "gstRatePercent": 5,
+      "baseUom": "QUINTAL",
+      "standardPricePerKgInr": 48,
+      "minStockKg": 4000,
+      "shelfLifeDays": 120
+    }
+  ],
+  "warehouses": [
+    {
+      "id": "wh-1",
+      "code": "WH-KRN",
+      "plantName": "Karnal Agri Milling Plant",
+      "warehouseName": "Karnal Central Silo & Rice Depot",
+      "city": "Karnal",
+      "state": "Haryana",
+      "capacityMt": 5000,
+      "storageLocations": [
+        {
+          "id": "loc-1a",
+          "code": "KRN-SILO-01",
+          "name": "Grain Silo A1",
+          "zoneType": "Ambient Silo",
+          "capacityMt": 2500
+        },
+        {
+          "id": "loc-1b",
+          "code": "KRN-BAG-01",
+          "name": "Dry Bagged Bay B1",
+          "zoneType": "Dry Bagged",
+          "capacityMt": 1500
+        },
+        {
+          "id": "loc-1c",
+          "code": "KRN-FIN-01",
+          "name": "Finished Goods Dispatch",
+          "zoneType": "Finished Dispatch",
+          "capacityMt": 800
+        },
+        {
+          "id": "loc-1d",
+          "code": "KRN-QC-01",
+          "name": "QC Quarantine Zone",
+          "zoneType": "Quarantine",
+          "capacityMt": 200
+        }
+      ]
+    },
+    {
+      "id": "wh-2",
+      "code": "WH-IND",
+      "plantName": "Indore Pulse & Flour Terminal",
+      "warehouseName": "Indore Grain Logistics Hub",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "capacityMt": 4200,
+      "storageLocations": [
+        {
+          "id": "loc-2a",
+          "code": "IND-SILO-01",
+          "name": "Wheat Silo S1",
+          "zoneType": "Ambient Silo",
+          "capacityMt": 2200
+        },
+        {
+          "id": "loc-2b",
+          "code": "IND-BAG-01",
+          "name": "Dry Pulse Bay B2",
+          "zoneType": "Dry Bagged",
+          "capacityMt": 1500
+        },
+        {
+          "id": "loc-2c",
+          "code": "IND-FIN-01",
+          "name": "Atta Dispatch Dock",
+          "zoneType": "Finished Dispatch",
+          "capacityMt": 500
+        }
+      ]
+    },
+    {
+      "id": "wh-3",
+      "code": "WH-NGP",
+      "plantName": "Nagpur Oilseed & Spice Depot",
+      "warehouseName": "Nagpur Cold & Ambient Vault",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "capacityMt": 3000,
+      "storageLocations": [
+        {
+          "id": "loc-3a",
+          "code": "NGP-COLD-01",
+          "name": "Cold Vault C1 (12°C)",
+          "zoneType": "Cold Storage",
+          "capacityMt": 1200
+        },
+        {
+          "id": "loc-3b",
+          "code": "NGP-BAG-01",
+          "name": "Oilseed Bay B3",
+          "zoneType": "Dry Bagged",
+          "capacityMt": 1800
+        }
+      ]
+    }
+  ],
+  "purchaseRequisitions": [
+    {
+      "id": "pr-1",
+      "docNumber": "PR-2026-0001",
+      "date": "2026-10-05",
+      "requestedBy": "Karnal Milling Supervisor",
+      "department": "Production & Packaging",
+      "materialId": "mat-5",
+      "warehouseId": "wh-1",
+      "qty": 1200,
+      "uom": "KG",
+      "requiredByDate": "2026-10-18",
+      "estimatedAmountInr": 174000,
+      "status": "PO Created",
+      "notes": "Q4 Basmati export packaging stock replenishment"
+    },
+    {
+      "id": "pr-2",
+      "docNumber": "PR-2026-0002",
+      "date": "2026-11-24",
+      "requestedBy": "Indore Plant Operations",
+      "department": "Procurement",
+      "materialId": "mat-4",
+      "warehouseId": "wh-2",
+      "qty": 150,
+      "uom": "QUINTAL",
+      "requiredByDate": "2026-12-10",
+      "estimatedAmountInr": 765000,
+      "status": "Open",
+      "notes": "Soybean replenishment for Indore terminal"
+    }
+  ],
+  "rfqs": [
+    {
+      "id": "rfq-1",
+      "docNumber": "RFQ-2026-0001",
+      "prId": "pr-1",
+      "date": "2026-10-07",
+      "materialId": "mat-5",
+      "warehouseId": "wh-1",
+      "qty": 1200,
+      "uom": "KG",
+      "quotations": [
+        {
+          "vendorId": "vnd-1",
+          "unitPricePerKgInr": 142,
+          "deliveryDays": 5,
+          "gstPercent": 18,
+          "quotedDate": "2026-10-09",
+          "selected": true
+        },
+        {
+          "vendorId": "vnd-2",
+          "unitPricePerKgInr": 149.5,
+          "deliveryDays": 8,
+          "gstPercent": 18,
+          "quotedDate": "2026-10-10",
+          "selected": false
+        }
+      ],
+      "status": "Awarded"
+    }
+  ],
+  "purchaseOrders": [
+    {
+      "id": "po-1",
+      "docNumber": "CPO-2026-0001",
+      "poType": "CROP_PROCUREMENT",
+      "date": "2026-09-18",
+      "farmerId": "frm-1",
+      "materialId": "mat-1",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1a",
+      "qty": 280,
+      "uom": "QUINTAL",
+      "qtyKg": 28000,
+      "unitPricePerKgInr": 42.5,
+      "gstPercent": 0,
+      "subtotalInr": 1190000,
+      "gstAmountInr": 0,
+      "totalAmountInr": 1190000,
+      "expectedDate": "2026-09-22",
+      "status": "Paid",
+      "approvedBy": "System Admin",
+      "approvedAt": "2026-09-18T11:00:00Z"
+    },
+    {
+      "id": "po-2",
+      "docNumber": "CPO-2026-0002",
+      "poType": "CROP_PROCUREMENT",
+      "date": "2026-10-14",
+      "farmerId": "frm-2",
+      "materialId": "mat-2",
+      "warehouseId": "wh-2",
+      "storageLocationId": "loc-2a",
+      "qty": 220,
+      "uom": "QUINTAL",
+      "qtyKg": 22000,
+      "unitPricePerKgInr": 34.5,
+      "gstPercent": 0,
+      "subtotalInr": 759000,
+      "gstAmountInr": 0,
+      "totalAmountInr": 759000,
+      "expectedDate": "2026-10-19",
+      "status": "Received",
+      "approvedBy": "System Admin",
+      "approvedAt": "2026-10-14T10:30:00Z"
+    },
+    {
+      "id": "po-3",
+      "docNumber": "PO-2026-0001",
+      "poType": "VENDOR_PO",
+      "date": "2026-10-11",
+      "prId": "pr-1",
+      "rfqId": "rfq-1",
+      "vendorId": "vnd-1",
+      "materialId": "mat-5",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1b",
+      "qty": 1200,
+      "uom": "KG",
+      "qtyKg": 1200,
+      "unitPricePerKgInr": 142,
+      "gstPercent": 18,
+      "subtotalInr": 170400,
+      "gstAmountInr": 30672,
+      "totalAmountInr": 201072,
+      "expectedDate": "2026-10-16",
+      "status": "Invoiced",
+      "approvedBy": "System Admin",
+      "approvedAt": "2026-10-11T15:00:00Z"
+    },
+    {
+      "id": "po-4",
+      "docNumber": "CPO-2026-0003",
+      "poType": "CROP_PROCUREMENT",
+      "date": "2026-11-10",
+      "farmerId": "frm-3",
+      "materialId": "mat-1",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1a",
+      "qty": 180,
+      "uom": "QUINTAL",
+      "qtyKg": 18000,
+      "unitPricePerKgInr": 39.5,
+      "gstPercent": 0,
+      "subtotalInr": 711000,
+      "gstAmountInr": 0,
+      "totalAmountInr": 711000,
+      "expectedDate": "2026-11-14",
+      "status": "Received",
+      "approvedBy": "System Admin",
+      "approvedAt": "2026-11-10T09:15:00Z"
+    },
+    {
+      "id": "po-5",
+      "docNumber": "CPO-2026-0004",
+      "poType": "CROP_PROCUREMENT",
+      "date": "2026-11-28",
+      "farmerId": "frm-4",
+      "materialId": "mat-4",
+      "warehouseId": "wh-3",
+      "storageLocationId": "loc-3b",
+      "qty": 140,
+      "uom": "QUINTAL",
+      "qtyKg": 14000,
+      "unitPricePerKgInr": 51,
+      "gstPercent": 0,
+      "subtotalInr": 714000,
+      "gstAmountInr": 0,
+      "totalAmountInr": 714000,
+      "expectedDate": "2026-12-05",
+      "status": "Approved",
+      "approvedBy": "System Admin",
+      "approvedAt": "2026-11-28T13:00:00Z"
+    },
+    {
+      "id": "po-6",
+      "docNumber": "CPO-2026-0005",
+      "poType": "CROP_PROCUREMENT",
+      "date": "2026-12-01",
+      "farmerId": "frm-5",
+      "materialId": "mat-3",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1b",
+      "qty": 65,
+      "uom": "QUINTAL",
+      "qtyKg": 6500,
+      "unitPricePerKgInr": 62,
+      "gstPercent": 0,
+      "subtotalInr": 403000,
+      "gstAmountInr": 0,
+      "totalAmountInr": 403000,
+      "expectedDate": "2026-12-08",
+      "status": "Pending Approval"
+    }
+  ],
+  "qualityInspections": [
+    {
+      "id": "qi-1",
+      "docNumber": "QI-2026-0001",
+      "date": "2026-09-21",
+      "poId": "po-1",
+      "poDocNumber": "CPO-2026-0001",
+      "sourceType": "FARMER",
+      "farmerId": "frm-1",
+      "materialId": "mat-1",
+      "inspectorName": "Dr. Arvind Chauhan",
+      "moisturePercent": 11.4,
+      "damagedGrainsPercent": 0.9,
+      "impuritiesPercent": 0.4,
+      "assignedGrade": "A",
+      "adjustedPricePerKgInr": 42.5,
+      "decision": "Accepted",
+      "remarks": "Extra long grain length 8.3mm, low moisture, premium export lot",
+      "grId": "gr-1"
+    },
+    {
+      "id": "qi-2",
+      "docNumber": "QI-2026-0002",
+      "date": "2026-10-18",
+      "poId": "po-2",
+      "poDocNumber": "CPO-2026-0002",
+      "sourceType": "FARMER",
+      "farmerId": "frm-2",
+      "materialId": "mat-2",
+      "inspectorName": "Neha Deshpande",
+      "moisturePercent": 10.8,
+      "damagedGrainsPercent": 1.1,
+      "impuritiesPercent": 0.5,
+      "assignedGrade": "A",
+      "adjustedPricePerKgInr": 34.5,
+      "decision": "Accepted",
+      "remarks": "Lustrous golden Sharbati wheat, hectolitre weight 81 kg/hl",
+      "grId": "gr-2"
+    },
+    {
+      "id": "qi-3",
+      "docNumber": "QI-2026-0003",
+      "date": "2026-10-15",
+      "poId": "po-3",
+      "poDocNumber": "PO-2026-0001",
+      "sourceType": "VENDOR",
+      "vendorId": "vnd-1",
+      "materialId": "mat-5",
+      "inspectorName": "Dr. Arvind Chauhan",
+      "moisturePercent": 0,
+      "damagedGrainsPercent": 0,
+      "impuritiesPercent": 0,
+      "assignedGrade": "A",
+      "adjustedPricePerKgInr": 142,
+      "decision": "Accepted",
+      "remarks": "Tensile strength & food-grade BOPP print verified",
+      "grId": "gr-3"
+    },
+    {
+      "id": "qi-4",
+      "docNumber": "QI-2026-0004",
+      "date": "2026-11-13",
+      "poId": "po-4",
+      "poDocNumber": "CPO-2026-0003",
+      "sourceType": "FARMER",
+      "farmerId": "frm-3",
+      "materialId": "mat-1",
+      "inspectorName": "Dr. Arvind Chauhan",
+      "moisturePercent": 13.6,
+      "damagedGrainsPercent": 2.4,
+      "impuritiesPercent": 1.1,
+      "assignedGrade": "B",
+      "adjustedPricePerKgInr": 39.5,
+      "decision": "Accepted",
+      "remarks": "Slightly higher moisture; graded B and routed for sun-drying before milling",
+      "grId": "gr-4"
+    }
+  ],
+  "batches": [
+    {
+      "id": "bat-1",
+      "batchNumber": "BATCH-2026-0001",
+      "materialId": "mat-1",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1a",
+      "qtyKg": 18000,
+      "unitCostPerKgInr": 42.5,
+      "grade": "A",
+      "receivedDate": "2026-09-21",
+      "expiryDate": "2027-09-21",
+      "sourceDocNumber": "GR-2026-0001",
+      "status": "Available"
+    },
+    {
+      "id": "bat-2",
+      "batchNumber": "BATCH-2026-0002",
+      "materialId": "mat-2",
+      "warehouseId": "wh-2",
+      "storageLocationId": "loc-2a",
+      "qtyKg": 22000,
+      "unitCostPerKgInr": 34.5,
+      "grade": "A",
+      "receivedDate": "2026-10-18",
+      "expiryDate": "2027-10-18",
+      "sourceDocNumber": "GR-2026-0002",
+      "status": "Available"
+    },
+    {
+      "id": "bat-3",
+      "batchNumber": "BATCH-2026-0003",
+      "materialId": "mat-5",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1b",
+      "qtyKg": 950,
+      "unitCostPerKgInr": 142,
+      "grade": "A",
+      "receivedDate": "2026-10-15",
+      "expiryDate": "2029-10-15",
+      "sourceDocNumber": "GR-2026-0003",
+      "status": "Available"
+    },
+    {
+      "id": "bat-4",
+      "batchNumber": "BATCH-2026-0004",
+      "materialId": "mat-1",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1a",
+      "qtyKg": 18000,
+      "unitCostPerKgInr": 39.5,
+      "grade": "B",
+      "receivedDate": "2026-11-13",
+      "expiryDate": "2027-11-13",
+      "sourceDocNumber": "GR-2026-0004",
+      "status": "Available"
+    },
+    {
+      "id": "bat-5",
+      "batchNumber": "BATCH-2026-0005",
+      "materialId": "mat-6",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1c",
+      "qtyKg": 3600,
+      "unitCostPerKgInr": 68.5,
+      "grade": "A",
+      "receivedDate": "2026-10-25",
+      "expiryDate": "2027-01-04",
+      "sourceDocNumber": "PROD-2026-0001",
+      "status": "Available"
+    }
+  ],
+  "materialDocuments": [
+    {
+      "id": "mdoc-1",
+      "docNumber": "GR-2026-0001",
+      "movementType": "GR",
+      "date": "2026-09-21",
+      "materialId": "mat-1",
+      "batchId": "bat-1",
+      "batchNumber": "BATCH-2026-0001",
+      "toWarehouseId": "wh-1",
+      "toLocationId": "loc-1a",
+      "qtyKg": 28000,
+      "unitCostPerKgInr": 42.5,
+      "totalValueInr": 1190000,
+      "referenceDocNumber": "CPO-2026-0001",
+      "postedBy": "Warehouse Manager",
+      "isReversed": false
+    },
+    {
+      "id": "mdoc-2",
+      "docNumber": "GR-2026-0002",
+      "movementType": "GR",
+      "date": "2026-10-18",
+      "materialId": "mat-2",
+      "batchId": "bat-2",
+      "batchNumber": "BATCH-2026-0002",
+      "toWarehouseId": "wh-2",
+      "toLocationId": "loc-2a",
+      "qtyKg": 22000,
+      "unitCostPerKgInr": 34.5,
+      "totalValueInr": 759000,
+      "referenceDocNumber": "CPO-2026-0002",
+      "postedBy": "Warehouse Manager",
+      "isReversed": false
+    },
+    {
+      "id": "mdoc-3",
+      "docNumber": "GR-2026-0003",
+      "movementType": "GR",
+      "date": "2026-10-15",
+      "materialId": "mat-5",
+      "batchId": "bat-3",
+      "batchNumber": "BATCH-2026-0003",
+      "toWarehouseId": "wh-1",
+      "toLocationId": "loc-1b",
+      "qtyKg": 1200,
+      "unitCostPerKgInr": 142,
+      "totalValueInr": 170400,
+      "referenceDocNumber": "PO-2026-0001",
+      "postedBy": "Warehouse Manager",
+      "isReversed": false
+    },
+    {
+      "id": "mdoc-4",
+      "docNumber": "GR-2026-0004",
+      "movementType": "GR",
+      "date": "2026-11-13",
+      "materialId": "mat-1",
+      "batchId": "bat-4",
+      "batchNumber": "BATCH-2026-0004",
+      "toWarehouseId": "wh-1",
+      "toLocationId": "loc-1a",
+      "qtyKg": 18000,
+      "unitCostPerKgInr": 39.5,
+      "totalValueInr": 711000,
+      "referenceDocNumber": "CPO-2026-0003",
+      "postedBy": "Warehouse Manager",
+      "isReversed": false
+    },
+    {
+      "id": "mdoc-5",
+      "docNumber": "GI-2026-0001",
+      "movementType": "PRODUCTION_CONSUME",
+      "date": "2026-10-22",
+      "materialId": "mat-1",
+      "batchId": "bat-1",
+      "batchNumber": "BATCH-2026-0001",
+      "fromWarehouseId": "wh-1",
+      "fromLocationId": "loc-1a",
+      "qtyKg": 10000,
+      "unitCostPerKgInr": 42.5,
+      "totalValueInr": 425000,
+      "referenceDocNumber": "PROD-2026-0001",
+      "postedBy": "Production Lead",
+      "isReversed": false
+    },
+    {
+      "id": "mdoc-6",
+      "docNumber": "GI-2026-0002",
+      "movementType": "PRODUCTION_CONSUME",
+      "date": "2026-10-22",
+      "materialId": "mat-5",
+      "batchId": "bat-3",
+      "batchNumber": "BATCH-2026-0003",
+      "fromWarehouseId": "wh-1",
+      "fromLocationId": "loc-1b",
+      "qtyKg": 250,
+      "unitCostPerKgInr": 142,
+      "totalValueInr": 35500,
+      "referenceDocNumber": "PROD-2026-0001",
+      "postedBy": "Production Lead",
+      "isReversed": false
+    },
+    {
+      "id": "mdoc-7",
+      "docNumber": "GR-2026-0005",
+      "movementType": "PRODUCTION_RECEIPT",
+      "date": "2026-10-25",
+      "materialId": "mat-6",
+      "batchId": "bat-5",
+      "batchNumber": "BATCH-2026-0005",
+      "toWarehouseId": "wh-1",
+      "toLocationId": "loc-1c",
+      "qtyKg": 7000,
+      "unitCostPerKgInr": 68.5,
+      "totalValueInr": 479500,
+      "referenceDocNumber": "PROD-2026-0001",
+      "postedBy": "Production Lead",
+      "isReversed": false
+    },
+    {
+      "id": "mdoc-8",
+      "docNumber": "GI-2026-0003",
+      "movementType": "SALES_DELIVERY",
+      "date": "2026-11-04",
+      "materialId": "mat-6",
+      "batchId": "bat-5",
+      "batchNumber": "BATCH-2026-0005",
+      "fromWarehouseId": "wh-1",
+      "fromLocationId": "loc-1c",
+      "qtyKg": 3400,
+      "unitCostPerKgInr": 68.5,
+      "totalValueInr": 232900,
+      "referenceDocNumber": "SO-2026-0001",
+      "postedBy": "Warehouse Manager",
+      "isReversed": false
+    }
+  ],
+  "transporters": [
+    {
+      "id": "trn-1",
+      "code": "TRN-001",
+      "name": "Punjab Haryana Agri Fleet Logistics",
+      "gstin": "06AAACP8821K1Z3",
+      "contactPerson": "Gurpreet Singh",
+      "phone": "+91 98150 44221",
+      "ratePerKmInr": 58,
+      "vehicles": [
+        {
+          "id": "veh-1",
+          "registrationNumber": "HR-05-BG-4421",
+          "vehicleType": "14-Wheeler Bulk",
+          "capacityMt": 28,
+          "driverName": "Sukhdev Sharma",
+          "driverPhone": "+91 98130 11223",
+          "status": "Available"
+        },
+        {
+          "id": "veh-2",
+          "registrationNumber": "HR-05-CD-9102",
+          "vehicleType": "10-Wheeler Truck",
+          "capacityMt": 18,
+          "driverName": "Ramesh Yadav",
+          "driverPhone": "+91 98130 99881",
+          "status": "On Trip"
+        }
+      ]
+    },
+    {
+      "id": "trn-2",
+      "code": "TRN-002",
+      "name": "Malwa Express Freight Movers",
+      "gstin": "23AABCM7721J1Z6",
+      "contactPerson": "Devendra Chouhan",
+      "phone": "+91 94250 11882",
+      "ratePerKmInr": 52,
+      "vehicles": [
+        {
+          "id": "veh-3",
+          "registrationNumber": "MP-09-HG-7740",
+          "vehicleType": "10-Wheeler Truck",
+          "capacityMt": 20,
+          "driverName": "Kamlesh Verma",
+          "driverPhone": "+91 98930 55412",
+          "status": "Available"
+        }
+      ]
+    }
+  ],
+  "shipments": [
+    {
+      "id": "shp-1",
+      "docNumber": "SHP-2026-0001",
+      "date": "2026-11-04",
+      "shipmentType": "OUTBOUND_SALES",
+      "referenceDocNumber": "SO-2026-0001",
+      "transporterId": "trn-1",
+      "vehicleId": "veh-1",
+      "origin": "Karnal Central Silo & Rice Depot",
+      "destination": "Kohinoor Heritage Foods Ltd, Sonipat",
+      "distanceKm": 85,
+      "weightMt": 3.4,
+      "ratePerKmInr": 58,
+      "loadingChargesInr": 2200,
+      "totalFreightInr": 7130,
+      "status": "Delivered",
+      "etaDate": "2026-11-04"
+    },
+    {
+      "id": "shp-2",
+      "docNumber": "SHP-2026-0002",
+      "date": "2026-12-01",
+      "shipmentType": "INBOUND_PROCUREMENT",
+      "referenceDocNumber": "CPO-2026-0004",
+      "transporterId": "trn-2",
+      "vehicleId": "veh-3",
+      "origin": "Latur Mandi Collection Center",
+      "destination": "Nagpur Cold & Ambient Vault",
+      "distanceKm": 430,
+      "weightMt": 14,
+      "ratePerKmInr": 52,
+      "loadingChargesInr": 3500,
+      "totalFreightInr": 25860,
+      "status": "In Transit",
+      "etaDate": "2026-12-03"
+    }
+  ],
+  "boms": [
+    {
+      "id": "bom-1",
+      "code": "BOM-BASMATI-01",
+      "finishedMaterialId": "mat-6",
+      "outputQtyKg": 700,
+      "processingLossPercent": 30,
+      "components": [
+        {
+          "materialId": "mat-1",
+          "qtyKg": 1000
+        },
+        {
+          "materialId": "mat-5",
+          "qtyKg": 25
+        }
+      ],
+      "conversionCostPerOutputKgInr": 2.71
+    },
+    {
+      "id": "bom-2",
+      "code": "BOM-ATTA-01",
+      "finishedMaterialId": "mat-7",
+      "outputQtyKg": 950,
+      "processingLossPercent": 5,
+      "components": [
+        {
+          "materialId": "mat-2",
+          "qtyKg": 1000
+        },
+        {
+          "materialId": "mat-5",
+          "qtyKg": 20
+        }
+      ],
+      "conversionCostPerOutputKgInr": 2.2
+    }
+  ],
+  "productionOrders": [
+    {
+      "id": "prod-1",
+      "docNumber": "PROD-2026-0001",
+      "date": "2026-10-22",
+      "bomId": "bom-1",
+      "finishedMaterialId": "mat-6",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1c",
+      "plannedOutputKg": 7000,
+      "actualOutputKg": 7000,
+      "status": "Completed",
+      "rawMaterialCostInr": 460500,
+      "conversionCostInr": 19000,
+      "totalCostInr": 479500,
+      "consumeDocNumber": "GI-2026-0001",
+      "receiptDocNumber": "GR-2026-0005",
+      "batchNumber": "BATCH-2026-0005"
+    },
+    {
+      "id": "prod-2",
+      "docNumber": "PROD-2026-0002",
+      "date": "2026-12-01",
+      "bomId": "bom-2",
+      "finishedMaterialId": "mat-7",
+      "warehouseId": "wh-2",
+      "storageLocationId": "loc-2c",
+      "plannedOutputKg": 4750,
+      "actualOutputKg": 0,
+      "status": "Planned",
+      "rawMaterialCostInr": 0,
+      "conversionCostInr": 0,
+      "totalCostInr": 0
+    }
+  ],
+  "salesQuotations": [
+    {
+      "id": "sq-1",
+      "docNumber": "SQ-2026-0001",
+      "date": "2026-11-01",
+      "customerId": "cus-1",
+      "materialId": "mat-6",
+      "warehouseId": "wh-1",
+      "qty": 34,
+      "uom": "QUINTAL",
+      "unitPricePerKgInr": 89,
+      "gstPercent": 5,
+      "totalAmountInr": 317730,
+      "validUntil": "2026-11-15",
+      "status": "Converted"
+    },
+    {
+      "id": "sq-2",
+      "docNumber": "SQ-2026-0002",
+      "date": "2026-11-28",
+      "customerId": "cus-3",
+      "materialId": "mat-6",
+      "warehouseId": "wh-1",
+      "qty": 20,
+      "uom": "QUINTAL",
+      "unitPricePerKgInr": 91,
+      "gstPercent": 5,
+      "totalAmountInr": 191100,
+      "validUntil": "2026-12-12",
+      "status": "Open"
+    }
+  ],
+  "salesOrders": [
+    {
+      "id": "so-1",
+      "docNumber": "SO-2026-0001",
+      "date": "2026-11-02",
+      "quotationId": "sq-1",
+      "customerId": "cus-1",
+      "materialId": "mat-6",
+      "warehouseId": "wh-1",
+      "storageLocationId": "loc-1c",
+      "qty": 34,
+      "uom": "QUINTAL",
+      "qtyKg": 3400,
+      "unitPricePerKgInr": 89,
+      "gstPercent": 5,
+      "isInterState": false,
+      "subtotalInr": 302600,
+      "cgstInr": 7565,
+      "sgstInr": 7565,
+      "igstInr": 0,
+      "totalAmountInr": 317730,
+      "deliveryDate": "2026-11-04",
+      "status": "Invoiced",
+      "deliveryDocNumber": "GI-2026-0003",
+      "invoiceId": "inv-2"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1",
+      "docNumber": "VINV-2026-0001",
+      "invoiceType": "VENDOR_INVOICE",
+      "date": "2026-10-16",
+      "dueDate": "2026-11-15",
+      "partyId": "vnd-1",
+      "partyName": "Kaveri Agri Packaging Pvt Ltd",
+      "referenceDocNumber": "PO-2026-0001",
+      "subtotalInr": 170400,
+      "cgstInr": 15336,
+      "sgstInr": 15336,
+      "igstInr": 0,
+      "gstTotalInr": 30672,
+      "totalAmountInr": 201072,
+      "paidAmountInr": 0,
+      "status": "Posted",
+      "threeWayMatched": true,
+      "journalDocNumber": "JE-2026-0004",
+      "isReversed": false
+    },
+    {
+      "id": "inv-2",
+      "docNumber": "SINV-2026-0001",
+      "invoiceType": "SALES_INVOICE",
+      "date": "2026-11-05",
+      "dueDate": "2026-12-05",
+      "partyId": "cus-1",
+      "partyName": "Kohinoor Heritage Foods Ltd",
+      "referenceDocNumber": "SO-2026-0001",
+      "subtotalInr": 302600,
+      "cgstInr": 7565,
+      "sgstInr": 7565,
+      "igstInr": 0,
+      "gstTotalInr": 15130,
+      "totalAmountInr": 317730,
+      "paidAmountInr": 200000,
+      "status": "Partially Paid",
+      "journalDocNumber": "JE-2026-0008",
+      "isReversed": false
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-1",
+      "docNumber": "FPAY-2026-0001",
+      "paymentType": "FARMER_PAYMENT",
+      "date": "2026-09-24",
+      "partyId": "frm-1",
+      "partyName": "Harpreet Singh Gill",
+      "referenceDocNumber": "CPO-2026-0001",
+      "amountInr": 1190000,
+      "mode": "NEFT",
+      "utrReference": "SBINR52026092400812",
+      "journalDocNumber": "JE-2026-0002",
+      "status": "Posted"
+    },
+    {
+      "id": "pay-2",
+      "docNumber": "CPAY-2026-0001",
+      "paymentType": "CUSTOMER_RECEIPT",
+      "date": "2026-11-12",
+      "partyId": "cus-1",
+      "partyName": "Kohinoor Heritage Foods Ltd",
+      "referenceDocNumber": "SINV-2026-0001",
+      "amountInr": 200000,
+      "mode": "RTGS",
+      "utrReference": "HDFCR52026111299401",
+      "journalDocNumber": "JE-2026-0009",
+      "status": "Posted"
+    }
+  ],
+  "glAccounts": [
+    {
+      "code": "1000",
+      "name": "Bank - HDFC Agri Operations",
+      "category": "Asset"
+    },
+    {
+      "code": "1100",
+      "name": "Accounts Receivable (Customers)",
+      "category": "Asset"
+    },
+    {
+      "code": "1200",
+      "name": "Inventory - Raw Crops & Inputs",
+      "category": "Asset"
+    },
+    {
+      "code": "1210",
+      "name": "Inventory - Finished Goods",
+      "category": "Asset"
+    },
+    {
+      "code": "1250",
+      "name": "Work In Progress (WIP)",
+      "category": "Asset"
+    },
+    {
+      "code": "1300",
+      "name": "Input GST Credit Receivable",
+      "category": "Asset"
+    },
+    {
+      "code": "2000",
+      "name": "GR/IR Clearing Account",
+      "category": "Liability"
+    },
+    {
+      "code": "2100",
+      "name": "Accounts Payable - Farmers",
+      "category": "Liability"
+    },
+    {
+      "code": "2110",
+      "name": "Accounts Payable - Vendors",
+      "category": "Liability"
+    },
+    {
+      "code": "2200",
+      "name": "Output GST Payable (CGST/SGST/IGST)",
+      "category": "Liability"
+    },
+    {
+      "code": "3000",
+      "name": "Share Capital & Retained Earnings",
+      "category": "Equity"
+    },
+    {
+      "code": "4000",
+      "name": "Agricultural Product Sales Revenue",
+      "category": "Revenue"
+    },
+    {
+      "code": "5000",
+      "name": "Cost of Goods Sold (COGS)",
+      "category": "Expense"
+    },
+    {
+      "code": "5100",
+      "name": "Processing & Conversion Expense",
+      "category": "Expense"
+    },
+    {
+      "code": "5200",
+      "name": "Inbound & Outbound Freight Expense",
+      "category": "Expense"
+    }
+  ],
+  "journalEntries": [
+    {
+      "id": "je-0",
+      "docNumber": "JE-2026-0000",
+      "date": "2026-09-01",
+      "sourceModule": "Finance",
+      "referenceDocNumber": "OPENING-CAP",
+      "narration": "Opening Working Capital & Operating Bank Balance",
+      "lines": [
+        {
+          "accountCode": "1000",
+          "accountName": "Bank - HDFC Agri Operations",
+          "debitInr": 6500000,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "3000",
+          "accountName": "Share Capital & Retained Earnings",
+          "debitInr": 0,
+          "creditInr": 6500000
+        }
+      ],
+      "totalDebitInr": 6500000,
+      "totalCreditInr": 6500000,
+      "postedBy": "System Admin",
+      "isReversed": false
+    },
+    {
+      "id": "je-1",
+      "docNumber": "JE-2026-0001",
+      "date": "2026-09-21",
+      "sourceModule": "Inventory",
+      "referenceDocNumber": "GR-2026-0001",
+      "narration": "Goods Receipt for CPO-2026-0001 (Harpreet Singh Gill - Basmati Paddy)",
+      "lines": [
+        {
+          "accountCode": "1200",
+          "accountName": "Inventory - Raw Crops & Inputs",
+          "debitInr": 1190000,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "2100",
+          "accountName": "Accounts Payable - Farmers",
+          "debitInr": 0,
+          "creditInr": 1190000
+        }
+      ],
+      "totalDebitInr": 1190000,
+      "totalCreditInr": 1190000,
+      "postedBy": "Warehouse Manager",
+      "isReversed": false
+    },
+    {
+      "id": "je-2",
+      "docNumber": "JE-2026-0002",
+      "date": "2026-09-24",
+      "sourceModule": "Finance",
+      "referenceDocNumber": "FPAY-2026-0001",
+      "narration": "Farmer Payment NEFT to Harpreet Singh Gill against CPO-2026-0001",
+      "lines": [
+        {
+          "accountCode": "2100",
+          "accountName": "Accounts Payable - Farmers",
+          "debitInr": 1190000,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "1000",
+          "accountName": "Bank - HDFC Agri Operations",
+          "debitInr": 0,
+          "creditInr": 1190000
+        }
+      ],
+      "totalDebitInr": 1190000,
+      "totalCreditInr": 1190000,
+      "postedBy": "Finance Controller",
+      "isReversed": false
+    },
+    {
+      "id": "je-3",
+      "docNumber": "JE-2026-0003",
+      "date": "2026-10-15",
+      "sourceModule": "Inventory",
+      "referenceDocNumber": "GR-2026-0003",
+      "narration": "Goods Receipt for Vendor PO-2026-0001 (BOPP Bags)",
+      "lines": [
+        {
+          "accountCode": "1200",
+          "accountName": "Inventory - Raw Crops & Inputs",
+          "debitInr": 170400,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "2000",
+          "accountName": "GR/IR Clearing Account",
+          "debitInr": 0,
+          "creditInr": 170400
+        }
+      ],
+      "totalDebitInr": 170400,
+      "totalCreditInr": 170400,
+      "postedBy": "Warehouse Manager",
+      "isReversed": false
+    },
+    {
+      "id": "je-4",
+      "docNumber": "JE-2026-0004",
+      "date": "2026-10-16",
+      "sourceModule": "Finance",
+      "referenceDocNumber": "VINV-2026-0001",
+      "narration": "3-Way Verified Vendor Invoice VINV-2026-0001 (Kaveri Agri Packaging)",
+      "lines": [
+        {
+          "accountCode": "2000",
+          "accountName": "GR/IR Clearing Account",
+          "debitInr": 170400,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "1300",
+          "accountName": "Input GST Credit Receivable",
+          "debitInr": 30672,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "2110",
+          "accountName": "Accounts Payable - Vendors",
+          "debitInr": 0,
+          "creditInr": 201072
+        }
+      ],
+      "totalDebitInr": 201072,
+      "totalCreditInr": 201072,
+      "postedBy": "Finance Controller",
+      "isReversed": false
+    },
+    {
+      "id": "je-5",
+      "docNumber": "JE-2026-0005",
+      "date": "2026-10-18",
+      "sourceModule": "Inventory",
+      "referenceDocNumber": "GR-2026-0002",
+      "narration": "Goods Receipt for CPO-2026-0002 (Rajeshwar Patidar - Sharbati Wheat)",
+      "lines": [
+        {
+          "accountCode": "1200",
+          "accountName": "Inventory - Raw Crops & Inputs",
+          "debitInr": 759000,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "2100",
+          "accountName": "Accounts Payable - Farmers",
+          "debitInr": 0,
+          "creditInr": 759000
+        }
+      ],
+      "totalDebitInr": 759000,
+      "totalCreditInr": 759000,
+      "postedBy": "Warehouse Manager",
+      "isReversed": false
+    },
+    {
+      "id": "je-6",
+      "docNumber": "JE-2026-0006",
+      "date": "2026-10-25",
+      "sourceModule": "Production",
+      "referenceDocNumber": "PROD-2026-0001",
+      "narration": "Production Milling Completion PROD-2026-0001 (7,000 KG 1121 Steam Basmati Rice)",
+      "lines": [
+        {
+          "accountCode": "1210",
+          "accountName": "Inventory - Finished Goods",
+          "debitInr": 479500,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "1200",
+          "accountName": "Inventory - Raw Crops & Inputs",
+          "debitInr": 0,
+          "creditInr": 460500
+        },
+        {
+          "accountCode": "5100",
+          "accountName": "Processing & Conversion Expense",
+          "debitInr": 0,
+          "creditInr": 19000
+        }
+      ],
+      "totalDebitInr": 479500,
+      "totalCreditInr": 479500,
+      "postedBy": "Production Lead",
+      "isReversed": false
+    },
+    {
+      "id": "je-7",
+      "docNumber": "JE-2026-0007",
+      "date": "2026-11-13",
+      "sourceModule": "Inventory",
+      "referenceDocNumber": "GR-2026-0004",
+      "narration": "Goods Receipt for CPO-2026-0003 (Balwinder Kaur Sandhu - Basmati Grade B)",
+      "lines": [
+        {
+          "accountCode": "1200",
+          "accountName": "Inventory - Raw Crops & Inputs",
+          "debitInr": 711000,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "2100",
+          "accountName": "Accounts Payable - Farmers",
+          "debitInr": 0,
+          "creditInr": 711000
+        }
+      ],
+      "totalDebitInr": 711000,
+      "totalCreditInr": 711000,
+      "postedBy": "Warehouse Manager",
+      "isReversed": false
+    },
+    {
+      "id": "je-8",
+      "docNumber": "JE-2026-0008",
+      "date": "2026-11-05",
+      "sourceModule": "Sales",
+      "referenceDocNumber": "SINV-2026-0001",
+      "narration": "Sales Invoice SINV-2026-0001 & COGS Recognition for SO-2026-0001",
+      "lines": [
+        {
+          "accountCode": "1100",
+          "accountName": "Accounts Receivable (Customers)",
+          "debitInr": 317730,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "5000",
+          "accountName": "Cost of Goods Sold (COGS)",
+          "debitInr": 232900,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "4000",
+          "accountName": "Agricultural Product Sales Revenue",
+          "debitInr": 0,
+          "creditInr": 302600
+        },
+        {
+          "accountCode": "2200",
+          "accountName": "Output GST Payable (CGST/SGST/IGST)",
+          "debitInr": 0,
+          "creditInr": 15130
+        },
+        {
+          "accountCode": "1210",
+          "accountName": "Inventory - Finished Goods",
+          "debitInr": 0,
+          "creditInr": 232900
+        }
+      ],
+      "totalDebitInr": 550630,
+      "totalCreditInr": 550630,
+      "postedBy": "Sales Executive",
+      "isReversed": false
+    },
+    {
+      "id": "je-9",
+      "docNumber": "JE-2026-0009",
+      "date": "2026-11-12",
+      "sourceModule": "Finance",
+      "referenceDocNumber": "CPAY-2026-0001",
+      "narration": "Partial Customer Receipt RTGS from Kohinoor Heritage Foods Ltd",
+      "lines": [
+        {
+          "accountCode": "1000",
+          "accountName": "Bank - HDFC Agri Operations",
+          "debitInr": 200000,
+          "creditInr": 0
+        },
+        {
+          "accountCode": "1100",
+          "accountName": "Accounts Receivable (Customers)",
+          "debitInr": 0,
+          "creditInr": 200000
+        }
+      ],
+      "totalDebitInr": 200000,
+      "totalCreditInr": 200000,
+      "postedBy": "Finance Controller",
+      "isReversed": false
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-1",
+      "timestamp": "2026-11-13T10:25:00Z",
+      "userId": "seed-wh",
+      "userName": "Warehouse Manager",
+      "role": "WAREHOUSE_MANAGER",
+      "module": "Inventory",
+      "action": "POST_GOODS_RECEIPT",
+      "documentNumber": "GR-2026-0004",
+      "details": "Received 18,000 KG Raw Pusa 1121 Basmati Paddy (Grade B) into Karnal Silo A1",
+      "isSampleData": true
+    },
+    {
+      "id": "aud-2",
+      "timestamp": "2026-11-12T15:10:00Z",
+      "userId": "seed-fin",
+      "userName": "Finance Controller",
+      "role": "FINANCE_CONTROLLER",
+      "module": "Finance",
+      "action": "POST_CUSTOMER_RECEIPT",
+      "documentNumber": "CPAY-2026-0001",
+      "details": "Recorded ₹2,00,000 RTGS receipt from Kohinoor Heritage Foods Ltd",
+      "isSampleData": true
+    },
+    {
+      "id": "aud-3",
+      "timestamp": "2026-11-05T14:30:00Z",
+      "userId": "seed-sal",
+      "userName": "Sales Executive",
+      "role": "SALES_EXECUTIVE",
+      "module": "Sales",
+      "action": "POST_SALES_INVOICE",
+      "documentNumber": "SINV-2026-0001",
+      "details": "Posted Sales Invoice ₹3,17,730 (incl. 5% GST) against SO-2026-0001",
+      "isSampleData": true
+    }
+  ]
+}
